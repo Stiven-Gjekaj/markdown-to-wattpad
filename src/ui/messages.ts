@@ -8,7 +8,7 @@ import type { Notice } from "../convert";
  * pasting, because a notice that only describes a problem leaves the writer
  * to guess the fix.
  */
-export function describe(notice: Notice): string {
+export function explain(notice: Notice): string {
   switch (notice.kind) {
     case "image": {
       const named = notice.alts.filter((alt) => alt.trim() !== "");
