@@ -1,5 +1,5 @@
 import { type Conversion, convert, DEFAULTS, type Options } from "../convert";
-import { describe } from "../ui/messages";
+import { explain } from "../ui/messages";
 import { SAMPLE } from "../ui/sample";
 import { copyPlain, copyRich } from "./clipboard";
 import { cleanCopy } from "./selection";
@@ -108,7 +108,7 @@ function render(): void {
   notices.replaceChildren(
     ...current.notices.map((notice) => {
       const item = document.createElement("li");
-      item.textContent = describe(notice);
+      item.textContent = explain(notice);
       if (notice.kind === "stray") {
         const jump = document.createElement("a");
         jump.href = `#p${notice.paragraphs[0]}`;

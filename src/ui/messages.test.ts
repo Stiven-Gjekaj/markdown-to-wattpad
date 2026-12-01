@@ -1,30 +1,30 @@
 import { expect, describe as group, it } from "vitest";
-import { describe, numberList } from "./messages";
+import { explain, numberList } from "./messages";
 
 group("the words for a notice", () => {
   it("names the pictures that were left out", () => {
-    expect(describe({ kind: "image", alts: ["The map", ""] })).toBe(
+    expect(explain({ kind: "image", alts: ["The map", ""] })).toBe(
       '2 pictures ("The map") left out. Wattpad takes a picture only as an upload. Add it in the Wattpad writer.',
     );
   });
 
   it("uses the singular for one", () => {
-    expect(describe({ kind: "link", count: 1 })).toMatch(/^1 link became/);
-    expect(describe({ kind: "dash", count: 1 })).toMatch(/^1 em dash in/);
-    expect(describe({ kind: "dash", count: 2 })).toMatch(/^2 em dashes in/);
+    expect(explain({ kind: "link", count: 1 })).toMatch(/^1 link became/);
+    expect(explain({ kind: "dash", count: 1 })).toMatch(/^1 em dash in/);
+    expect(explain({ kind: "dash", count: 2 })).toMatch(/^2 em dashes in/);
   });
 
   it("names the paragraphs that show asterisks", () => {
-    expect(describe({ kind: "stray", paragraphs: [4] })).toMatch(
+    expect(explain({ kind: "stray", paragraphs: [4] })).toMatch(
       /^Paragraph 4 still shows asterisks\./,
     );
-    expect(describe({ kind: "stray", paragraphs: [4, 9] })).toMatch(
+    expect(explain({ kind: "stray", paragraphs: [4, 9] })).toMatch(
       /^Paragraphs 4 and 9 still show asterisks\./,
     );
   });
 
   it("shows each tag the way it was written", () => {
-    expect(describe({ kind: "tag", names: ["center", "span"] })).toContain(
+    expect(explain({ kind: "tag", names: ["center", "span"] })).toContain(
       "<center>, <span>",
     );
   });
