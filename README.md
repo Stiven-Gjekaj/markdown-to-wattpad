@@ -10,7 +10,7 @@ _Paste a chapter. Copy it into the Wattpad writer with the formatting already in
 [![Pages](https://img.shields.io/github/actions/workflow/status/Stiven-Gjekaj/markdown-to-wattpad/deploy.yml?branch=main&style=for-the-badge&label=pages&labelColor=14110e&logo=githubpages&logoColor=white)](https://github.com/Stiven-Gjekaj/markdown-to-wattpad/actions/workflows/deploy.yml)
 ![TypeScript](https://img.shields.io/badge/typescript-ff7a3d?style=for-the-badge&logo=typescript&logoColor=14110e)
 ![Astro](https://img.shields.io/badge/astro-ff9a4f?style=for-the-badge&logo=astro&logoColor=14110e)
-[![MIT licence](https://img.shields.io/badge/mit_licence-ffc46b?style=for-the-badge&logoColor=14110e)](LICENSE)
+[![CC BY-NC licence](https://img.shields.io/badge/cc_by--nc_licence-ffc46b?style=for-the-badge&logoColor=14110e)](LICENSE)
 
 <p align="center">
   <a href="https://stiven-gjekaj.github.io/markdown-to-wattpad/"><b>Use it in your browser</b></a> |
@@ -265,7 +265,7 @@ The [changelog](CHANGELOG.md) records what changed.
 
 ## License
 
-Released under the MIT License.
+Released under the CC BY-NC 4.0 licence. You can fork, change, and share it with credit, but not for a commercial purpose.
 See [LICENSE](LICENSE) for the full text, and [TERMS.md](TERMS.md) for the
 project terms.
 
