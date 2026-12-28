@@ -7,3 +7,13 @@
 # bundle without it.
 allowBuilds:
   esbuild: true
+
+# svgo is a dependency of astro. svgo 4.1.0 is the newest release, and it asks
+# for css-select 6 and css-what 7. Those versions bring in domutils 3 and
+# css-what 7, which have open security alerts. css-select 7 uses the fixed
+# releases of both. Remove these lines when a release of svgo asks for
+# css-select 7 and css-what 8.1.0 or newer.
+# See https://github.com/svg/svgo/issues/2349
+overrides:
+  "svgo>css-select": "^7.0.0"
+  "svgo>css-what": "^8.1.0"
