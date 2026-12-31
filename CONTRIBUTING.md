@@ -25,7 +25,7 @@ This costs you one message and can save you a rewritten pull request.
 
 You need Node 24 and pnpm.
 
-    git clone https://github.com/Stiven-Gjekaj/markdown-to-wattpad
+    git clone https://github.com/ZeroWarnings/markdown-to-wattpad
     cd markdown-to-wattpad
     pnpm install
     pnpm dev

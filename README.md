@@ -6,14 +6,14 @@
 
 _Paste a chapter. Copy it into the Wattpad writer with the formatting already in place._
 
-[![CI](https://img.shields.io/github/actions/workflow/status/Stiven-Gjekaj/markdown-to-wattpad/ci.yml?branch=main&style=for-the-badge&label=ci&labelColor=14110e&logo=githubactions&logoColor=white)](https://github.com/Stiven-Gjekaj/markdown-to-wattpad/actions/workflows/ci.yml)
-[![Pages](https://img.shields.io/github/actions/workflow/status/Stiven-Gjekaj/markdown-to-wattpad/deploy.yml?branch=main&style=for-the-badge&label=pages&labelColor=14110e&logo=githubpages&logoColor=white)](https://github.com/Stiven-Gjekaj/markdown-to-wattpad/actions/workflows/deploy.yml)
+[![CI](https://img.shields.io/github/actions/workflow/status/ZeroWarnings/markdown-to-wattpad/ci.yml?branch=main&style=for-the-badge&label=ci&labelColor=14110e&logo=githubactions&logoColor=white)](https://github.com/ZeroWarnings/markdown-to-wattpad/actions/workflows/ci.yml)
+[![Pages](https://img.shields.io/github/actions/workflow/status/ZeroWarnings/markdown-to-wattpad/deploy.yml?branch=main&style=for-the-badge&label=pages&labelColor=14110e&logo=githubpages&logoColor=white)](https://github.com/ZeroWarnings/markdown-to-wattpad/actions/workflows/deploy.yml)
 ![TypeScript](https://img.shields.io/badge/typescript-ff7a3d?style=for-the-badge&logo=typescript&logoColor=14110e)
 ![Astro](https://img.shields.io/badge/astro-ff9a4f?style=for-the-badge&logo=astro&logoColor=14110e)
 [![GPL-3.0 licence](https://img.shields.io/badge/gpl--3.0_licence-ffc46b?style=for-the-badge&logoColor=14110e)](LICENSE)
 
 <p align="center">
-  <a href="https://stiven-gjekaj.github.io/markdown-to-wattpad/"><b>Use it in your browser</b></a> |
+  <a href="https://zerowarnings.github.io/markdown-to-wattpad/"><b>Use it in your browser</b></a> |
   <a href="#what-changes"><b>What changes</b></a> |
   <a href="#paste-it-into-wattpad"><b>Paste it</b></a> |
   <a href="#how-it-works"><b>How it works</b></a> |
@@ -275,5 +275,5 @@ Wattpad is a trademark of its owner. This project is not made by Wattpad and
 has no connection with it.
 
 <div align="center">
-<sub>Your chapter stays on your device. <a href="https://stiven-gjekaj.github.io/markdown-to-wattpad/">Try it</a>.</sub>
+<sub>Your chapter stays on your device. <a href="https://zerowarnings.github.io/markdown-to-wattpad/">Try it</a>.</sub>
 </div>

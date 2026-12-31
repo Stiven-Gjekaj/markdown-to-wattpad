@@ -15,7 +15,7 @@
 ## Ask a question or report a problem
 
 - Search the existing
-  [issues](https://github.com/Stiven-Gjekaj/markdown-to-wattpad/issues) first,
+  [issues](https://github.com/ZeroWarnings/markdown-to-wattpad/issues) first,
   in case somebody has already asked.
 - If a chapter converts badly, open a bug report. Attach the smallest piece of
   Markdown that shows the problem, and say what Wattpad should get.
