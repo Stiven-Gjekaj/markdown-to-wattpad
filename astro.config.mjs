@@ -7,7 +7,7 @@ import { defineConfig } from "astro/config";
 // absolute URLs in the sitemap, and `base` prefixes every internal link.
 // Never write a link as "/favicon.svg". Write it with the base, or the link
 // breaks in production while it still works in development.
-const SITE = "https://stiven-gjekaj.github.io";
+const SITE = "https://zerowarnings.github.io";
 const BASE = "/markdown-to-wattpad";
 
 export default defineConfig({
