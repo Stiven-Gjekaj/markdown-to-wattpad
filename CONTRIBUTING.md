@@ -4,6 +4,9 @@
 
 # Contributing to Markdown to Wattpad
 
+Read the [rules of the ZeroWarnings organization](https://github.com/ZeroWarnings/.github/blob/main/CONTRIBUTING.md) first.
+They apply to this repository too.
+
 Thanks for your interest in Markdown to Wattpad, a page that turns a chapter
 written in Markdown into text for the Wattpad writer.
 Contributions of all kinds are welcome: bug reports, a chapter that converts
